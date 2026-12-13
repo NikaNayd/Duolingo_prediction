@@ -134,4 +134,4 @@ jupyter notebook
 Обсуждение результатов, итоговые выводы и подготовка общей презентации — совместная работа команды.
 
 ## Презентация
-
+https://docs.google.com/presentation/d/14M6ZphosI1483EnOkbkDIA4QiW5vgSGrWRCkqGyc7xc/edit?usp=sharing 
